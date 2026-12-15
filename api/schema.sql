@@ -1,0 +1,6 @@
+CREATE TABLE IF NOT EXISTS chloe_registrations (
+  email TEXT PRIMARY KEY COLLATE NOCASE,
+  pseudo TEXT NOT NULL,
+  consent_version TEXT NOT NULL,
+  created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
